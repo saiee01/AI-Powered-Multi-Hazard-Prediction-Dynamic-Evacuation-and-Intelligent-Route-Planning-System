@@ -34,5 +34,6 @@ Initially developed for Uttarakhand, India, with geographical expansion planned 
    ```
 4. Run the frontend using its configured development command.
 
+
 ### Objective
 To leverage artificial intelligence, geospatial data, and intelligent routing to improve disaster preparedness, risk awareness, and emergency evacuation support.
